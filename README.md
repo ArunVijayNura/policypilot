@@ -4,13 +4,13 @@
 
 ### Helping new app developers fix policy problems before they submit: a product case study from problem to launch
 
-[![Live prototype](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://policypilot.streamlit.app/)
+[![Live prototype](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://policypilot-casestudy.streamlit.app/)
 [![CI](https://github.com/ArunVijayNura/policypilot/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/policypilot/actions/workflows/ci.yml)
 ![Type](https://img.shields.io/badge/type-PM%20case%20study-6E3560)
 ![Domain](https://img.shields.io/badge/domain-app%20store%20policy%20%C2%B7%20developer%20experience-1f6feb)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**[▶ Try the prototype](https://policypilot.streamlit.app/)** · **[Read the PRD](docs/04-prd.md)** · **[See the metrics](docs/05-metrics.md)**
+**[▶ Try the prototype](https://policypilot-casestudy.streamlit.app/)** · **[Read the PRD](docs/04-prd.md)** · **[See the metrics](docs/05-metrics.md)**
 
 </div>
 

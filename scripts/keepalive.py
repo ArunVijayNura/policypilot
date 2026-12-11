@@ -10,7 +10,7 @@ import sys
 
 from playwright.sync_api import sync_playwright
 
-APP_URL = "https://policypilot.streamlit.app/"
+APP_URL = "https://policypilot-casestudy.streamlit.app/"
 WAKE_BUTTON = "Yes, get this app back up!"
 
 

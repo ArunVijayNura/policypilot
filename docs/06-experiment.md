@@ -36,7 +36,7 @@ Not everyone will read the panel, and not everyone who reads it will fix things.
 
 \*Counts only published apps, and needs 90 days of follow-up after the last app goes live.
 
-(Two-sided test, α = 0.05, power = 80%. The experiment planner in the [live prototype](https://policypilot.streamlit.app/) recalculates these.)
+(Two-sided test, α = 0.05, power = 80%. The experiment planner in the [live prototype](https://policypilot-casestudy.streamlit.app/) recalculates these.)
 
 **Decision:** size for a **10% relative reduction** (the product goal is 15%, but we don't want to miss a smaller real win), run for **7 weeks**, and read the guardrail at 90 days. The guardrail can only detect a large (50%) rise, so it is backed by spot audits of apps that changed their answers after a finding.
 

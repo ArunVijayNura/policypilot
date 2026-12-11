@@ -2,7 +2,7 @@
 
 ← [Experiment](06-experiment.md) · Next: [Launch & review →](08-launch-and-review.md)
 
-**[▶ Open the live prototype](https://policypilot.streamlit.app/)**
+**[▶ Open the live prototype](https://policypilot-casestudy.streamlit.app/)**
 
 The prototype is the **Preflight panel** from the [PRD](04-prd.md) (requirements E1–E3), plus the PM views used to decide what to build. It runs on synthetic data, so anyone can try it.
 
